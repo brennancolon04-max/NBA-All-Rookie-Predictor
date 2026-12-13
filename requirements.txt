@@ -1,0 +1,12 @@
+nba_api
+pandas
+numpy
+scipy
+scikit-learn
+joblib
+matplotlib
+xgboost
+lightgbm
+# Optional, only for the BART model (slow; may lag behind the newest Python version):
+# pymc
+# pymc-bart
